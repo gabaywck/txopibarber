@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Txopibarber · Barbería en Galdakao</title>
+<meta name="description" content="Txopibarber, barbería para chicos en Galdakao. Corte, fade y barba con estilo urbano. Reserva tu cita por WhatsApp."/>
+<meta name="robots" content="index, follow"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+
+<link rel="canonical" href="https://txopibarber.example/"/>
+<link rel="icon" type="image/jpeg" href="assets/img/logo.jpg"/>
+
+<meta property="og:type" content="business.business"/>
+<meta property="og:site_name" content="Txopibarber"/>
+<meta property="og:title" content="Txopibarber · Barbería en Galdakao"/>
+<meta property="og:description" content="Barbería para chicos en Galdakao. Corte, fade y barba con estilo urbano. Reserva por WhatsApp."/>
+<meta property="og:image" content="assets/img/post1.jpg"/>
+<meta property="og:locale" content="es_ES"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Txopibarber · Barbería en Galdakao"/>
+<meta name="twitter:description" content="Barbería para chicos en Galdakao. Corte, fade y barba con estilo urbano."/>
+<meta name="twitter:image" content="assets/img/post1.jpg"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Txopibarber",
+  "image": "assets/img/post1.jpg",
+  "telephone": "+34682140306",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Zamakoa, 5",
+    "addressLocality": "Galdakao",
+    "addressRegion": "Bizkaia",
+    "postalCode": "48960",
+    "addressCountry": "ES"
+  },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "10:00", "closes": "20:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00" }
+  ],
+  "sameAs": [ "https://www.instagram.com/txopibarber" ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte" }, "price": "13", "priceCurrency": "EUR" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fade / Degradado" }, "price": "15", "priceCurrency": "EUR" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte + Barba" }, "price": "20", "priceCurrency": "EUR" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diseño / Líneas" }, "price": "5", "priceCurrency": "EUR" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cejas" }, "price": "5", "priceCurrency": "EUR" },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pack Completo" }, "price": "28", "priceCurrency": "EUR" }
+    ]
+  }
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Epilogue:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --concrete:#191815;
+  --concrete2:#242220;
+  --orange:#862c58;
+  --orange2:#a83f70;
+  --white:#f1efe8;
+  --muted:#98938859;
+  --muted2:#9b968b;
+  --rule:#38352f;
+}
+
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Epilogue',sans-serif;background:var(--concrete);color:var(--white);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.5px;line-height:.98}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+img{max-width:100%;display:block}
+
+.wrap{max-width:1280px;margin:0 auto;padding:0 1.5rem}
+.stripe{height:8px;background:repeating-linear-gradient(45deg,var(--orange) 0 14px,var(--concrete) 14px 28px)}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:.12s}
+.reveal-delay-2{transition-delay:.24s}
+.reveal-delay-3{transition-delay:.36s}
+
+.tag{font-family:'Epilogue',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:2.5px;font-size:.75rem;color:var(--orange)}
+
+/* ───────── WHATSAPP FAB ───────── */
+.wa-fab{
+  position:fixed;bottom:1.6rem;right:1.6rem;z-index:500;width:58px;height:58px;border-radius:50%;
+  background:var(--orange);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:1.4rem;
+  box-shadow:0 8px 24px rgba(134,44,88,.5);transition:transform .2s,background .2s;
+}
+.wa-fab:hover{transform:translateY(-2px);background:var(--orange2)}
+
+/* ───────── COOKIE BANNER ───────── */
+#cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:600;background:var(--concrete2);border-top:1px solid var(--rule);padding:1rem 1.5rem;display:none}
+#cookie-banner.show{display:block}
+.cookie-inner{max-width:1100px;margin:0 auto;display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap}
+.cookie-text{font-size:.85rem;color:var(--muted2);flex:1;min-width:240px}
+.cookie-btns{display:flex;gap:.6rem}
+.cookie-btn{padding:.55rem 1.2rem;border-radius:2px;border:1px solid var(--rule);background:transparent;color:var(--white);font-weight:600;cursor:pointer;font-size:.85rem}
+.cookie-accept{background:var(--orange);border-color:var(--orange);color:var(--white)}
+
+/* ───────── MASTHEAD ───────── */
+header{position:relative;z-index:400;background:var(--concrete);transition:box-shadow .3s}
+.meta-bar{
+  display:flex;justify-content:space-between;align-items:center;padding:.6rem 1.5rem;
+  font-family:'Epilogue',sans-serif;font-size:.72rem;letter-spacing:1.5px;color:var(--muted2);
+  border-bottom:1px solid var(--rule);text-transform:uppercase;
+}
+.meta-bar a{color:var(--orange)}
+.masthead{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;
+  padding:1.1rem 1.5rem;
+}
+.mast-logo{display:flex;align-items:center;gap:.9rem}
+.mast-logo img{width:44px;height:44px;object-fit:cover;border-radius:4px;border:2px solid var(--rule)}
+.mast-logo span{font-size:clamp(1.3rem,3vw,1.7rem);font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:1px}
+.nav-links{display:flex;gap:1.8rem;align-items:center}
+.nav-links a{font-family:'Epilogue',sans-serif;font-size:.82rem;text-transform:uppercase;letter-spacing:1px;color:var(--muted2);font-weight:600}
+.nav-links a:hover{color:var(--orange)}
+.nav-btn{background:var(--orange)!important;color:var(--white)!important;padding:.6rem 1.2rem;border-radius:2px;font-weight:700!important}
+.nav-btn:hover{background:var(--orange2)!important}
+.ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:.4rem}
+.ham span{width:24px;height:2px;background:var(--white)}
+.mobile-nav{position:fixed;top:0;left:0;right:0;bottom:0;background:var(--concrete);z-index:390;display:flex;flex-direction:column;padding:6rem 2rem 2rem;gap:1.5rem;transform:translateX(100%);transition:transform .3s ease}
+.mobile-nav.open{transform:translateX(0)}
+.mobile-nav a{font-family:'Anton',sans-serif;font-size:1.7rem;text-transform:uppercase}
+.m-btn{background:var(--orange);color:var(--white);text-align:center;padding:.9rem;font-weight:700;text-transform:uppercase}
+@media(max-width:860px){.nav-links{display:none}.ham{display:flex}}
+
+/* ───────── COVER / HERO ───────── */
+#cover{position:relative;padding:7rem 1.5rem 3.5rem;overflow:hidden;isolation:isolate}
+#cover::before{
+  content:'';position:absolute;inset:-20px;z-index:-2;
+  background:url('assets/img/graffiti_sign.jpg') center center/cover no-repeat;
+  filter:blur(2px) brightness(.55) saturate(1.2);transform:scale(1.02);
+}
+#cover::after{
+  content:'';position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(20,18,15,.45) 0%,rgba(20,18,15,.68) 60%,var(--concrete) 100%);
+}
+.cover-grid{max-width:900px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:0}
+.cover-kicker{display:flex;align-items:center;gap:.6rem;margin-bottom:1.1rem;justify-content:center}
+.cover-kicker .dot{width:6px;height:6px;background:var(--orange);border-radius:50%}
+.cover-headline{position:relative;margin-bottom:1.1rem;display:flex;justify-content:center}
+.cover-headline::before{
+  content:'';position:absolute;inset:-30% -2%;z-index:-1;
+  background:radial-gradient(ellipse 85% 80% at center,rgba(216,90,150,.4) 0%,rgba(168,63,112,.2) 45%,transparent 75%);
+  filter:blur(8px);
+}
+.cover-logo{width:100%;max-width:620px;position:relative;filter:drop-shadow(0 8px 30px rgba(0,0,0,.6))}
+.cover-desc{color:#e8e4db;max-width:560px;font-size:1.1rem;margin:0 auto 1.8rem;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.cover-ctas{display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:2rem;justify-content:center}
+.btn{
+  display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.7rem;
+  font-family:'Epilogue',sans-serif;font-weight:700;font-size:.92rem;letter-spacing:.3px;border-radius:2px;
+  text-transform:uppercase;transition:transform .15s,box-shadow .15s,background .15s;
+}
+.btn-primary{background:var(--orange);color:var(--white);box-shadow:0 6px 18px rgba(134,44,88,.4)}
+.btn-primary:hover{background:var(--orange2);transform:translateY(-2px)}
+.btn-outline{background:transparent;border:2px solid var(--white);color:var(--white)}
+.btn-outline:hover{border-color:var(--orange);color:var(--orange)}
+.cover-stats{display:flex;gap:1.8rem;flex-wrap:wrap;justify-content:center;padding-top:1.6rem;border-top:1px solid rgba(241,239,232,.15)}
+.cover-stats b{display:block;font-family:'Anton',sans-serif;font-size:1.15rem;text-transform:uppercase}
+.cover-stats span{font-size:.78rem;color:#cfc9bd}
+.cover-scroll{
+  width:fit-content;margin:2.5rem auto 0;z-index:1;
+  font-family:'Epilogue',sans-serif;font-size:.7rem;letter-spacing:2px;text-transform:uppercase;color:#cfc9bd;
+  display:flex;flex-direction:column;align-items:center;gap:.5rem;
+}
+.cover-scroll::after{content:'';width:1px;height:30px;background:linear-gradient(var(--orange),transparent)}
+
+/* ───────── SECTION HEADERS ───────── */
+.sec-head{display:grid;grid-template-columns:auto 1fr;align-items:end;gap:1.5rem;padding:4rem 1.5rem 0;max-width:1280px;margin:0 auto}
+.sec-num{font-family:'Epilogue',sans-serif;font-weight:700;font-size:.85rem;color:var(--orange);letter-spacing:1px}
+.sec-head h2{font-size:clamp(2rem,4.8vw,3.2rem)}
+
+/* ───────── SERVICIOS (rate card) ───────── */
+#servicios{background:var(--concrete2);padding-bottom:4.5rem}
+.rate-list{max-width:1280px;margin:2rem auto 0;padding:0 1.5rem}
+.rate-row{
+  display:grid;grid-template-columns:3rem 1fr auto;gap:1.2rem;align-items:baseline;
+  padding:1.35rem 0;border-bottom:1px solid var(--rule);transition:padding-left .2s,background .2s;
+}
+.rate-row:hover{padding-left:.8rem;background:rgba(134,44,88,.12)}
+.rate-num{font-family:'Epilogue',sans-serif;font-weight:700;color:var(--orange);font-size:.85rem;letter-spacing:.5px}
+.rate-name{font-family:'Anton',sans-serif;font-size:clamp(1.2rem,2.4vw,1.6rem);text-transform:uppercase;letter-spacing:.3px}
+.rate-desc{color:var(--muted2);font-size:.95rem;font-weight:400;font-family:'Epilogue',sans-serif;text-transform:none;display:block;margin-top:.3rem;letter-spacing:0}
+.rate-price{font-family:'Anton',sans-serif;color:var(--orange);font-size:1.3rem;white-space:nowrap}
+
+/* ───────── AMBIENTE (feature spread) ───────── */
+#ambiente{padding:4.5rem 0 5rem}
+.feature{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;max-width:1280px;margin:2rem auto 0;padding:0 1.5rem;align-items:start}
+.feature-img{position:relative}
+.feature-img img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.feature-img .tag-float{position:absolute;top:0;left:0;background:var(--orange);color:var(--white);padding:.5rem 1rem;font-family:'Epilogue',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase}
+.feature-copy{padding:1rem 0 1rem 3rem}
+.dropcap:first-letter{
+  float:left;font-family:'Anton',sans-serif;font-size:4.4rem;line-height:.72;
+  padding:.05em .15em 0 0;color:var(--orange);
+}
+.dropcap{color:var(--muted2);font-size:1.08rem}
+blockquote{
+  font-family:'Anton',sans-serif;font-size:clamp(1.4rem,3.2vw,2rem);text-transform:uppercase;
+  line-height:1.15;border-left:4px solid var(--orange);padding-left:1.2rem;margin:2rem 0;color:var(--white);
+}
+.feature-list{margin-top:2rem;display:flex;flex-direction:column;gap:0}
+.feature-list li{display:grid;grid-template-columns:2rem 1fr;gap:.8rem;padding:1.1rem 0;border-top:1px solid var(--rule);color:var(--muted2)}
+.feature-list b{color:var(--white)}
+.feature-list .fi{font-family:'Epilogue',sans-serif;font-weight:700;color:var(--orange);font-size:.85rem}
+@media(max-width:860px){.feature{grid-template-columns:1fr}.feature-copy{padding-left:0;margin-top:2.5rem}}
+
+/* ───────── GALERÍA (spread) ───────── */
+#galeria{background:var(--concrete2);padding:4.5rem 0 5rem}
+.spread{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem;max-width:1280px;margin:2rem auto 0;padding:0 1.5rem}
+.spread a{position:relative;overflow:hidden;display:block;border-radius:4px;aspect-ratio:1/1}
+.spread img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.spread a:hover img{transform:scale(1.05)}
+.spread .fig{position:absolute;bottom:.6rem;left:.6rem;background:var(--orange);color:var(--white);padding:.2rem .55rem;font-family:'Epilogue',sans-serif;font-weight:700;font-size:.65rem;z-index:2;letter-spacing:.5px;text-transform:uppercase}
+@media(max-width:760px){
+  .spread{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ───────── CTA ───────── */
+#cta{padding:5.5rem 1.5rem;background:var(--orange);color:var(--white)}
+.cta-inner{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2rem}
+.cta-inner h2{font-size:clamp(2.2rem,5.5vw,3.8rem);color:var(--white)}
+.cta-inner p{color:#dcb8c9;margin-top:.6rem;max-width:420px;font-weight:500}
+.cta-inner .btn-primary{background:var(--white);color:var(--orange);box-shadow:none}
+.cta-inner .btn-primary:hover{background:#dcd6c8}
+@media(max-width:760px){.cta-inner{grid-template-columns:1fr}}
+
+/* ───────── CONTACTO / COLOPHON ───────── */
+#contacto{padding:5rem 1.5rem 3rem}
+.colophon{max-width:1280px;margin:2rem auto 0;padding:0 1.5rem;display:grid;grid-template-columns:repeat(3,1fr) 1.3fr;gap:0}
+.col-block{border-left:1px solid var(--rule);padding:0 1.5rem}
+.col-block:first-child{border-left:none;padding-left:0}
+.col-block h4{font-family:'Epilogue',sans-serif;font-weight:700;font-size:.75rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--orange);margin-bottom:.8rem}
+.col-block a,.col-block p{color:var(--muted2)}
+.col-block a{color:var(--white);font-weight:600}
+.map-wrap{border:1px solid var(--rule);border-radius:4px;overflow:hidden;min-height:260px;filter:grayscale(1) invert(.9) contrast(1.05)}
+.map-wrap iframe{width:100%;height:100%;min-height:260px;border:0}
+@media(max-width:960px){.colophon{grid-template-columns:1fr 1fr;gap:2rem 0}.col-block{border-left:none;padding:0}.col-block:nth-child(4){grid-column:1/-1;margin-top:1rem}}
+
+footer{border-top:1px solid var(--rule);padding:2rem 1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-family:'Epilogue',sans-serif;font-size:.78rem;color:var(--muted2);letter-spacing:.3px}
+footer .f-links{display:flex;gap:1.2rem}
+footer .f-links button{background:none;border:none;color:var(--muted2);cursor:pointer;font-family:inherit;font-size:inherit;text-decoration:underline}
+
+/* ───────── MODALS ───────── */
+.modal-overlay{position:fixed;inset:0;background:rgba(10,9,7,.85);z-index:900;display:none;align-items:center;justify-content:center;padding:1.5rem}
+.modal-overlay.show{display:flex}
+.modal-box{background:var(--concrete2);border:1px solid var(--rule);border-radius:4px;max-width:640px;max-height:80vh;overflow-y:auto;padding:2rem}
+.modal-box h2{margin-bottom:1rem;font-size:1.4rem}
+.modal-box p{color:var(--muted2);margin-bottom:.8rem;font-size:.95rem;font-family:'Epilogue',sans-serif}
+.modal-close{float:right;background:none;border:none;color:var(--white);font-size:1.4rem;cursor:pointer}
+</style>
+</head>
+<body>
+
+<a href="https://wa.me/34682140306?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" class="wa-fab" aria-label="WhatsApp">💬</a>
+
+<div id="cookie-banner">
+  <div class="cookie-inner">
+    <p class="cookie-text">Usamos cookies propias para mejorar tu experiencia. Más info en nuestra <button class="cookie-btn" style="border:none;padding:0;text-decoration:underline;display:inline" onclick="openModal('modal-privacidad')">Política de Privacidad</button>.</p>
+    <div class="cookie-btns">
+      <button class="cookie-btn" onclick="setCookieConsent(false)">Rechazar</button>
+      <button class="cookie-btn cookie-accept" onclick="setCookieConsent(true)">Aceptar</button>
+    </div>
+  </div>
+</div>
+
+<header id="nav">
+  <div class="meta-bar">
+    <span>Vol. 01 — Galdakao, Bizkaia</span>
+    <span>Solo chicos · <a href="https://www.instagram.com/txopibarber" target="_blank">@txopibarber</a></span>
+  </div>
+  <div class="masthead">
+    <a href="#" class="mast-logo"><img src="assets/img/logo.jpg" alt="Txopibarber"/><span>Txopibarber</span></a>
+    <ul class="nav-links">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#ambiente">Ambiente</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="https://wa.me/34682140306?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" class="nav-btn">Reservar</a></li>
+    </ul>
+    <button class="ham" id="ham" aria-label="Menú"><span></span><span></span><span></span></button>
+  </div>
+  <div class="stripe"></div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#servicios" onclick="closeMenu()">Servicios</a>
+  <a href="#ambiente" onclick="closeMenu()">Ambiente</a>
+  <a href="#galeria" onclick="closeMenu()">Galería</a>
+  <a href="#contacto" onclick="closeMenu()">Contacto</a>
+  <a href="https://wa.me/34682140306?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" class="m-btn" onclick="closeMenu()">Reservar por WhatsApp</a>
+</div>
+
+<!-- ── COVER ── -->
+<section id="cover">
+  <div class="cover-grid">
+    <div class="reveal in">
+      <div class="cover-kicker"><span class="dot"></span><span class="tag">Barbería · Galdakao</span></div>
+      <h1 class="cover-headline"><img src="assets/img/logo.svg" alt="Txopibarber" class="cover-logo"/></h1>
+      <p class="cover-desc">Fades limpios, diseños a cuchilla y ambiente urbano. Txopibarber es el sitio donde la peña joven de Galdakao viene a arreglarse con estilo, sin postureo.</p>
+      <div class="cover-ctas">
+        <a href="https://wa.me/34682140306?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" class="btn btn-primary">💬 Reservar por WhatsApp</a>
+        <a href="#galeria" class="btn btn-outline">Ver trabajos</a>
+      </div>
+      <div class="cover-stats">
+        <div><b>Solo chicos</b><span>Ambiente exclusivo</span></div>
+        <div><b>Fades &amp; diseños</b><span>Precisión a cuchilla</span></div>
+        <div><b>Zamakoa, 5</b><span>Galdakao</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="cover-scroll">Descubre más</div>
+</section>
+
+<!-- ── SERVICIOS ── -->
+<section id="servicios">
+  <div class="sec-head reveal"><span class="sec-num">§ 01</span><h2>Servicios</h2></div>
+  <p class="wrap" style="color:var(--muted2);margin-top:.8rem;max-width:520px">Precios orientativos — se confirman en local.</p>
+  <div class="rate-list">
+    <div class="rate-row reveal"><span class="rate-num">01</span><span class="rate-name">Corte<span class="rate-desc">Corte a máquina y tijera, acabado limpio.</span></span><span class="rate-price">13€</span></div>
+    <div class="rate-row reveal reveal-delay-1"><span class="rate-num">02</span><span class="rate-name">Fade / Degradado<span class="rate-desc">Degradado de precisión, bajo o alto fade.</span></span><span class="rate-price">15€</span></div>
+    <div class="rate-row reveal reveal-delay-2"><span class="rate-num">03</span><span class="rate-name">Corte + Barba<span class="rate-desc">El combo completo, arreglo de barba incluido.</span></span><span class="rate-price">20€</span></div>
+    <div class="rate-row reveal"><span class="rate-num">04</span><span class="rate-name">Diseño / Líneas<span class="rate-desc">Líneas y diseños a cuchilla.</span></span><span class="rate-price">5€</span></div>
+    <div class="rate-row reveal reveal-delay-1"><span class="rate-num">05</span><span class="rate-name">Cejas<span class="rate-desc">Perfilado de cejas a cuchilla.</span></span><span class="rate-price">5€</span></div>
+    <div class="rate-row reveal reveal-delay-2"><span class="rate-num">06</span><span class="rate-name">Pack Completo<span class="rate-desc">Corte + barba + diseño + cejas.</span></span><span class="rate-price">28€</span></div>
+  </div>
+</section>
+
+<!-- ── AMBIENTE ── -->
+<section id="ambiente">
+  <div class="sec-head reveal"><span class="sec-num">§ 02</span><h2>El sitio</h2></div>
+  <div class="feature">
+    <div class="feature-img reveal">
+      <div class="tag-float">Galdakao</div>
+      <img src="assets/img/barber_portrait.jpg" alt="Equipo Txopibarber"/>
+    </div>
+    <div class="feature-copy reveal reveal-delay-1">
+      <p class="dropcap">Txopibarber no es una barbería más. Es el sitio donde la peña joven de Galdakao viene a arreglarse con buena música, buen rollo y cero postureo.</p>
+      <blockquote>&ldquo;Grafiti en las paredes, actitud en el aire.&rdquo;</blockquote>
+      <ul class="feature-list">
+        <li><span class="fi">01</span><div><b>Estilo urbano</b> — grafiti en las paredes, luces de neón, mucha personalidad.</div></li>
+        <li><span class="fi">02</span><div><b>Ambiente chill</b> — música, conversación y confianza mientras te arreglan.</div></li>
+        <li><span class="fi">03</span><div><b>Trabajo de precisión</b> — fades, diseños y detalles cuidados al máximo.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── GALERÍA ── -->
+<section id="galeria">
+  <div class="sec-head reveal"><span class="sec-num">§ 03</span><h2>Galería</h2></div>
+  <p class="wrap" style="color:var(--muted2);margin-top:.8rem;max-width:520px">Directo del Instagram <a href="https://www.instagram.com/txopibarber" target="_blank" style="color:var(--orange);font-weight:600">@txopibarber</a>.</p>
+  <div class="spread">
+    <a href="https://www.instagram.com/txopibarber" target="_blank" class="reveal"><img src="assets/img/post1.jpg" alt="Local Txopibarber"/><span class="fig">Fig. 01</span></a>
+    <a href="https://www.instagram.com/txopibarber" target="_blank" class="reveal reveal-delay-1"><img src="assets/img/clipper_neon.jpg" alt="Herramientas Txopibarber"/><span class="fig">Fig. 02</span></a>
+    <a href="https://www.instagram.com/txopibarber" target="_blank" class="reveal reveal-delay-2"><img src="assets/img/toolkit_case.jpg" alt="Maletín de herramientas Txopibarber"/><span class="fig">Fig. 03</span></a>
+    <a href="https://www.instagram.com/txopibarber" target="_blank" class="reveal reveal-delay-1"><img src="assets/img/product_sprays.jpg" alt="Productos Txopibarber"/><span class="fig">Fig. 04</span></a>
+    <a href="https://www.instagram.com/txopibarber" target="_blank" class="reveal reveal-delay-2"><img src="assets/img/product_powder.jpg" alt="Productos de estilismo Txopibarber"/><span class="fig">Fig. 05</span></a>
+  </div>
+</section>
+
+<!-- ── CTA ── -->
+<section id="cta">
+  <div class="cta-inner">
+    <div class="reveal">
+      <h2>¿Te apuntas?</h2>
+      <p>Escríbenos por WhatsApp y te damos hora. Fácil y rápido.</p>
+    </div>
+    <a href="https://wa.me/34682140306?text=Hola,%20quiero%20reservar%20una%20cita" target="_blank" class="btn btn-primary reveal reveal-delay-1">💬 Reservar por WhatsApp</a>
+  </div>
+</section>
+
+<!-- ── CONTACTO ── -->
+<section id="contacto">
+  <div class="sec-head reveal" style="padding-top:0"><span class="sec-num">§ 04</span><h2>Visítanos</h2></div>
+  <div class="colophon">
+    <div class="col-block reveal">
+      <h4>Dirección</h4>
+      <p>Zamakoa, 5<br/>48960 Galdakao, Bizkaia</p>
+    </div>
+    <div class="col-block reveal reveal-delay-1">
+      <h4>WhatsApp</h4>
+      <p><a href="https://wa.me/34682140306" target="_blank">682 14 03 06</a></p>
+    </div>
+    <div class="col-block reveal reveal-delay-2">
+      <h4>Instagram</h4>
+      <p><a href="https://www.instagram.com/txopibarber" target="_blank">@txopibarber</a></p>
+    </div>
+    <div class="col-block reveal reveal-delay-3" style="border-left:1px solid var(--rule)">
+      <div class="map-wrap"><iframe src="https://maps.google.com/maps?q=Zamakoa+5+48960+Galdakao+Bizkaia&output=embed&z=16" loading="lazy" allowfullscreen></iframe></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="year"></span> Txopibarber · Galdakao</span>
+  <div class="f-links">
+    <button onclick="openModal('modal-legal')">Aviso Legal</button>
+    <button onclick="openModal('modal-privacidad')">Política de Privacidad</button>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="modal-legal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-legal')">&times;</button>
+    <h2>Aviso Legal</h2>
+    <p>Titular: Txopibarber · Zamakoa, 5, 48960 Galdakao, Bizkaia · Contacto: 682 14 03 06.</p>
+    <p>Este sitio web tiene carácter informativo sobre los servicios de barbería ofrecidos.</p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-privacidad">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modal-privacidad')">&times;</button>
+    <h2>Política de Privacidad</h2>
+    <p>Este sitio no recopila datos mediante formularios propios. En caso de contacto por WhatsApp, los datos facilitados (nombre, teléfono) se usan solo para gestionar tu cita y no se ceden a terceros.</p>
+    <p>Puedes ejercer tus derechos de acceso, rectificación o supresión contactando por WhatsApp al 682 14 03 06.</p>
+  </div>
+</div>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').style.boxShadow = window.scrollY>20 ? '0 4px 20px rgba(0,0,0,.4)' : 'none';
+});
+
+const ham=document.getElementById('ham'), mobileNav=document.getElementById('mobileNav');
+ham.addEventListener('click',()=>mobileNav.classList.toggle('open'));
+function closeMenu(){mobileNav.classList.remove('open')}
+
+const revealEls=document.querySelectorAll('.reveal');
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:.1});
+revealEls.forEach(el=>io.observe(el));
+
+function setCookieConsent(v){
+  localStorage.setItem('txopi_cookie_consent', v?'accepted':'rejected');
+  document.getElementById('cookie-banner').classList.remove('show');
+}
+if(!localStorage.getItem('txopi_cookie_consent')){
+  document.getElementById('cookie-banner').classList.add('show');
+}
+
+function openModal(id){document.getElementById(id).classList.add('show')}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+document.querySelectorAll('.modal-overlay').forEach(ov=>{
+  ov.addEventListener('click',e=>{ if(e.target===ov) ov.classList.remove('show'); });
+});
+</script>
+
+</body>
+</html>
